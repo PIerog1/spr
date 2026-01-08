@@ -11,16 +11,18 @@ import Przycisk from './components/DoubleClick.jsx'
 import Przycisk1 from './components/ButtonSize.jsx';
 import Alert1 from './components/AlertClose.jsx';
 import Alert3 from './components/ColorAlert.jsx';
-import DefaultValue from './components/71';
-import DefaultValue2 from './components/72.jsx';
+/*import DefaultValue from './components/71';*/
+import Lista from './components/IngredientList.jsx';
+import Przepis from './components/RecipeTitle.jsx';
+
 
 function App() {
   return (
+    /*
     <>
     <h2>Zadanie 7.1</h2>
     <DefaultValue></DefaultValue>
     <h2>Zadanie 7.2</h2>
-    <DefaultValue2></DefaultValue2>
     <h2>Zadanie 9.1</h2>
     <Counter2></Counter2>
     <h2>Zadanie 9.2</h2>
@@ -40,6 +42,14 @@ function App() {
     <Alert1></Alert1>
     <h2>zadanie 13.2</h2>
     <Alert3></Alert3>
+    
+    <Lista></Lista>
+    <Przepis></Przepis>
+    </>
+    */
+    <>
+    <Lista></Lista>
+    <Przepis></Przepis>
     </>
   );
 }
